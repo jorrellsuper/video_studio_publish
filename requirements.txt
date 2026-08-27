@@ -1,0 +1,3 @@
+# video_studio 运行依赖
+# 仅依赖 requests，其余用 Python 标准库 + 本机 ComfyUI
+requests>=2.28

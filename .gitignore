@@ -1,0 +1,14 @@
+# ===== 敏感信息 =====
+# API key（复制 .env.example 为 .env 并填入真实 key）
+.env
+
+# ===== Python =====
+__pycache__/
+*.pyc
+
+# ===== 运行产物 =====
+# 生成的分镜/参考图/配音/成片等
+video_studio/output/
+
+# ===== 本机开发脚本（含本机绝对路径，不建议提交）=====
+video_studio/verify_shot0_*.py
